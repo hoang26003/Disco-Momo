@@ -1,0 +1,811 @@
+fileFormatVersion: 2
+guid: 3614db7c4f3a5b946833c73417bae5be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6321204629370595503
+    second: Disco Momo_full_0
+  - first:
+      213: 6712449197461036583
+    second: Disco Momo_full_1
+  - first:
+      213: 7429057765556609656
+    second: Disco Momo_full_2
+  - first:
+      213: -6822090965608721060
+    second: Disco Momo_full_3
+  - first:
+      213: -3524805693917769041
+    second: Disco Momo_full_4
+  - first:
+      213: -1189043648542236547
+    second: Disco Momo_full_5
+  - first:
+      213: -2663376994645452457
+    second: Disco Momo_full_6
+  - first:
+      213: -720687079462744468
+    second: Disco Momo_full_7
+  - first:
+      213: 6520567162276638783
+    second: Disco Momo_full_8
+  - first:
+      213: -3824551153840931486
+    second: Disco Momo_full_9
+  - first:
+      213: 1993854895073265830
+    second: Disco Momo_full_10
+  - first:
+      213: 886099600750506312
+    second: Disco Momo_full_11
+  - first:
+      213: 7088520804880081945
+    second: Disco Momo_full_12
+  - first:
+      213: -844517422654362161
+    second: Disco Momo_full_13
+  - first:
+      213: -3607750811938258204
+    second: Disco Momo_full_14
+  - first:
+      213: -5887467092843415328
+    second: Disco Momo_full_15
+  - first:
+      213: -8689992440534417091
+    second: Disco Momo_full_16
+  - first:
+      213: -5179879356617033285
+    second: Disco Momo_full_17
+  - first:
+      213: -2455989106579637167
+    second: Disco Momo_full_18
+  - first:
+      213: -8124678716727003050
+    second: Disco Momo_full_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Disco Momo_full_0
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 977
+        width: 267
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 133.5, y: -61.65383}
+        - {x: 133.5, y: 93.82694}
+        - {x: 84.15625, y: 133.5}
+        - {x: -61.794918, y: 133.5}
+        - {x: -130.54004, y: 104.40386}
+        - {x: -133.5, y: 86.423096}
+        - {x: -133.5, y: -75.40383}
+        - {x: -55.449215, y: -133.5}
+        - {x: 104.25098, y: -133.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa860368e1e69b750800000000000000
+      internalID: 6321204629370595503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_1
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 672
+        width: 123
+        height: 437
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 61.5, y: -208}
+        - {x: 61.5, y: -0.692303}
+        - {x: 42.922382, y: 211.90385}
+        - {x: 38.691914, y: 219.3077}
+        - {x: -36.398903, y: 219.3077}
+        - {x: -50.147926, y: 216.13463}
+        - {x: -61.5, y: 80.75001}
+        - {x: -61.5, y: -219.5}
+        - {x: 56.671406, y: -219.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72e55832bf8672d50800000000000000
+      internalID: 6712449197461036583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_2
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 707
+        width: 85
+        height: 402
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 42, y: 201.9519}
+        - {x: -41.817387, y: 201.9519}
+        - {x: -41.817387, y: -197.85579}
+        - {x: -30.183596, y: -202}
+        - {x: 42, y: -202}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 872ebdb4da0591760800000000000000
+      internalID: 7429057765556609656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_3
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 715
+        width: 385
+        height: 398
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 192, y: 199}
+        - {x: -191.58395, y: 199}
+        - {x: -191.58395, y: -189.79805}
+        - {x: -184.18063, y: -199}
+        - {x: 192, y: -199}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c559d7969601351a0800000000000000
+      internalID: -6822090965608721060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_4
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 715
+        width: 381
+        height: 398
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 192, y: -181.33652}
+        - {x: 192, y: 199}
+        - {x: -192, y: 199}
+        - {x: -192, y: -199}
+        - {x: 180.90134, y: -199}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa2d1c785ef551fc0800000000000000
+      internalID: -3524805693917769041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_5
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 832
+        width: 40
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 44, y: 176.5}
+        - {x: -43.946754, y: 176.5}
+        - {x: -43.946754, y: -176.5}
+        - {x: 44, y: -176.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d70a43af91baf7fe0800000000000000
+      internalID: -1189043648542236547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_6
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 613
+        width: 330
+        height: 330
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 118.78613, y: -148.42308}
+        - {x: 165.32129, y: -64.86538}
+        - {x: 165.32129, y: 54.65385}
+        - {x: 151.57227, y: 89.55769}
+        - {x: 113.49805, y: 141.38461}
+        - {x: 77.53906, y: 165.5}
+        - {x: -135.04199, y: 165.5}
+        - {x: -165.5, y: 117.05769}
+        - {x: -165.5, y: -143.13461}
+        - {x: -89.56445, y: -164.28847}
+        - {x: 98.69141, y: -164.28847}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 759d53b0cb8c90bd0800000000000000
+      internalID: -2663376994645452457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_7
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 379
+        width: 203
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 101, y: -63.115387}
+        - {x: 101, y: 78.61538}
+        - {x: 75.12305, y: 101}
+        - {x: -99.38379, y: 101}
+        - {x: -101, y: 96.59615}
+        - {x: -101, y: -55.71154}
+        - {x: -52.848633, y: -101}
+        - {x: 83.583984, y: -101}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6ec86a6bea9ff5f0800000000000000
+      internalID: -720687079462744468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_8
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 378
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 101, y: -78.39424}
+        - {x: 101, y: 89.77883}
+        - {x: 100.179695, y: 100.5}
+        - {x: -100.76757, y: 100.5}
+        - {x: -100.76757, y: -100.5}
+        - {x: 82.2002, y: -100.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3073916945bd7a50800000000000000
+      internalID: 6520567162276638783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_9
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 377
+        width: 203
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 101, y: -95.78845}
+        - {x: 101, y: 101}
+        - {x: -101, y: 101}
+        - {x: -101, y: -84.15384}
+        - {x: -60.904263, y: -101}
+        - {x: 90.33499, y: -101}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26d300a2df67ceac0800000000000000
+      internalID: -3824551153840931486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_10
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 376
+        width: 203
+        height: 204
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 84.720726, y: -78.80769}
+        - {x: 101, y: -36.500004}
+        - {x: 101, y: 63.980766}
+        - {x: 57.22268, y: 101}
+        - {x: -56.999977, y: 101}
+        - {x: -68.633766, y: 99.94231}
+        - {x: -101, y: 50.230766}
+        - {x: -101, y: -78.80769}
+        - {x: -55.94236, y: -101}
+        - {x: 62.510765, y: -101}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a8048296789bab10800000000000000
+      internalID: 1993854895073265830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_11
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 387
+        width: 194
+        height: 220
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 97, y: -75.21155}
+        - {x: 97, y: 46.42307}
+        - {x: 12.920953, y: 110.5}
+        - {x: -60.054634, y: 110.5}
+        - {x: -97, y: 104.596146}
+        - {x: -97, y: -74.153854}
+        - {x: -90.72553, y: -110.115395}
+        - {x: 78.49322, y: -110.115395}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 841795264ee0c4c00800000000000000
+      internalID: 886099600750506312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_12
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 387
+        width: 195
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 97, y: -85.788475}
+        - {x: 97, y: 47.48076}
+        - {x: 24.882793, y: 110.5}
+        - {x: -55.496113, y: 110.5}
+        - {x: -96.74318, y: 96.134605}
+        - {x: -96.74318, y: -80.50001}
+        - {x: -62.899433, y: -110.115395}
+        - {x: 88.33982, y: -110.115395}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 914e7dd8d1c7f5260800000000000000
+      internalID: 7088520804880081945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_13
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 118
+        width: 59
+        height: 294
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 29.5, y: 147}
+        - {x: -29.48676, y: 147}
+        - {x: -29.48676, y: -146.95193}
+        - {x: 29.5, y: -146.95193}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcdee08e0eba744f0800000000000000
+      internalID: -844517422654362161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_14
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 98
+        width: 204
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 101, y: -68.0577}
+        - {x: 101, y: 52.519226}
+        - {x: 65.60449, y: 101}
+        - {x: -91.98047, y: 101}
+        - {x: -101, y: 56.749996}
+        - {x: -101, y: -57.480774}
+        - {x: -94.0957, y: -67.00001}
+        - {x: -38.041992, y: -100.84616}
+        - {x: 67.71973, y: -100.84616}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e20b4050c1beedc0800000000000000
+      internalID: -3607750811938258204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_15
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 97
+        width: 202
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 101, y: -50.076927}
+        - {x: 101, y: 68.38461}
+        - {x: 58.932625, y: 101}
+        - {x: -50.001945, y: 101}
+        - {x: -94.42187, y: 85.307686}
+        - {x: -100.76757, y: 55.692303}
+        - {x: -100.76757, y: -53.250004}
+        - {x: -71.15429, y: -100.84616}
+        - {x: 63.163094, y: -100.84616}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e834484fd38b4ea0800000000000000
+      internalID: -5887467092843415328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_16
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 96
+        width: 203
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 101, y: -96.49999}
+        - {x: 101, y: 101}
+        - {x: -79.941376, y: 101}
+        - {x: -101, y: 70.61537}
+        - {x: -101, y: -81.69231}
+        - {x: -55.616177, y: -100.73077}
+        - {x: 95.62308, y: -100.73077}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d31cd19bae1f66780800000000000000
+      internalID: -8689992440534417091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_17
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 96
+        width: 203
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 98.46975, y: -80.63461}
+        - {x: 101, y: -59.480766}
+        - {x: 101, y: 90.711525}
+        - {x: 97.41213, y: 101}
+        - {x: -98.24705, y: 101}
+        - {x: -101, y: 85.423065}
+        - {x: -101, y: -73.23077}
+        - {x: -45.366188, y: -100.73077}
+        - {x: 66.741234, y: -100.73077}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb976795b2f5d18b0800000000000000
+      internalID: -5179879356617033285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_18
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 96
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 97, y: -53.663456}
+        - {x: 97, y: 83.836525}
+        - {x: 89.07959, y: 97}
+        - {x: -85.427246, y: 97}
+        - {x: -97, y: 77.49037}
+        - {x: -97, y: -42.028843}
+        - {x: -69.56299, y: -97}
+        - {x: 76.38818, y: -97}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15c77128be29aedd0800000000000000
+      internalID: -2455989106579637167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Disco Momo_full_19
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 152
+        width: 139
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 69.5, y: -14.057693}
+        - {x: 69.5, y: 24.019232}
+        - {x: 69.09279, y: 26.134615}
+        - {x: 13.039083, y: 67}
+        - {x: -11.286113, y: 67}
+        - {x: -69.455055, y: 44.115387}
+        - {x: -69.455055, y: -66.94231}
+        - {x: 60.631855, y: -66.94231}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6587f47e0c75f3f80800000000000000
+      internalID: -8124678716727003050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6e0974bb756be124184b91c8ea0d0135
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Disco Momo_full_0: 6321204629370595503
+      Disco Momo_full_1: 6712449197461036583
+      Disco Momo_full_10: 1993854895073265830
+      Disco Momo_full_11: 886099600750506312
+      Disco Momo_full_12: 7088520804880081945
+      Disco Momo_full_13: -844517422654362161
+      Disco Momo_full_14: -3607750811938258204
+      Disco Momo_full_15: -5887467092843415328
+      Disco Momo_full_16: -8689992440534417091
+      Disco Momo_full_17: -5179879356617033285
+      Disco Momo_full_18: -2455989106579637167
+      Disco Momo_full_19: -8124678716727003050
+      Disco Momo_full_2: 7429057765556609656
+      Disco Momo_full_3: -6822090965608721060
+      Disco Momo_full_4: -3524805693917769041
+      Disco Momo_full_5: -1189043648542236547
+      Disco Momo_full_6: -2663376994645452457
+      Disco Momo_full_7: -720687079462744468
+      Disco Momo_full_8: 6520567162276638783
+      Disco Momo_full_9: -3824551153840931486
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
